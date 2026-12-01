@@ -8,7 +8,9 @@
     <meta name="application-version" content="20261124.2">
     <title>RUI Support Center</title>
 
+    <script src="theme.js?v=20261201.1"></script>
     <link rel="stylesheet" href="style.css?v=preview2">
+    <link rel="stylesheet" href="theme.css?v=20261201.1">
 
     <!-- ECharts 5 no longer ships map data; this script only registers the world map dataset. -->
 
@@ -22,6 +24,15 @@
 
     <header class="site-header">
         <div class="top-bar">
+            <label class="theme-control" for="themeMode">
+                <span class="theme-icon" aria-hidden="true"></span>
+                <span class="sr-only" data-i18n="theme_label">显示模式</span>
+                <select id="themeMode">
+                    <option value="auto" data-i18n="theme_auto">自动</option>
+                    <option value="light" data-i18n="theme_light">浅色</option>
+                    <option value="dark" data-i18n="theme_dark">深色</option>
+                </select>
+            </label>
             <div class="lang-selector">
                 <button id="languageButton" class="lang-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langDropdown">
                     <span class="current-lang" data-i18n="lang_select">语言 / Language</span>
